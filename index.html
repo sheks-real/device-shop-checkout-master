@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>Device Shop Checkout | devChallenges.io</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div>Checkout</div>
+      <div>3 items</div>
+    </header>
+
+    <main>
+      <div class="left-panel">
+        <div class="product-items-sub-right">
+          <!-- Item 1: iPhone -->
+          <div class="cart-item">
+            <div class="product-items">
+              <div class="img-box"><img src="resources/Gold@2x.png" /></div>
+              <div class="wrapper">
+                <div class="info">
+                  <p>iPhone 12 Pro</p>
+                  <p>Golden</p>
+                </div>
+                <div class="quantity">x 1</div>
+              </div>
+            </div>
+            <div class="sub-right">
+              <p>$999.00</p>
+              <div>X</div>
+            </div>
+          </div>
+
+          <!-- Item 2: Apple Watch -->
+          <div class="cart-item">
+            <div class="product-items">
+              <div class="img-box">
+                <img src="resources/Apple-watchx2.png" />
+              </div>
+              <div class="wrapper">
+                <div class="info">
+                  <p>Apple Watch</p>
+                  <p>Blue</p>
+                </div>
+                <div class="quantity">x 1</div>
+              </div>
+            </div>
+            <div class="sub-right">
+              <p>$399.00</p>
+              <div>X</div>
+            </div>
+          </div>
+
+          <!-- Item 3: iMac -->
+          <div class="cart-item">
+            <div class="product-items">
+              <div class="img-box"><img src="resources/iMac@2x.png" /></div>
+              <div class="wrapper">
+                <div class="info">
+                  <p>iMac</p>
+                  <p>Green</p>
+                </div>
+                <div class="quantity">x 1</div>
+              </div>
+            </div>
+            <div class="sub-right">
+              <p>$1199.00</p>
+              <div>X</div>
+            </div>
+          </div>
+        </div>
+        <div class="coupon">
+          <input type="text" placeholder="Enter Coupon Code" /><button>
+            Apply Coupon
+          </button>
+        </div>
+        <div class="totals">
+          <div class="t"><span>Sub total</span><span>$2597.00</span></div>
+          <div class="t"><span>Tax</span><span>$629.00</span></div>
+          <div class="t"><span>Total</span><span>$32597.00</span></div>
+        </div>
+      </div>
+      <form class="right-panel" action="#" method="post">
+        <div class="sub-heading">Contact Information</div>
+        <div class="i-p">
+          <label for="name">First & Last name</label
+          ><input type="text" id="name" placeholder="Enter first & last name" />
+        </div>
+        <div class="i-p">
+          <label for="mail">Email Address</label
+          ><input type="email" id="mail" placeholder="Enter email address" />
+        </div>
+        <div class="location">
+          <div class="i-p">
+            <label for="Country">Country</label
+            ><select id="Country">
+              <option value="one">Finland</option>
+              <option value="two">USA</option>
+              <option value="three">India</option>
+            </select>
+          </div>
+          <div class="i-p">
+            <label for="post-code">Postal Code</label
+            ><input type="text" id="post-code" placeholder="433221" />
+          </div>
+        </div>
+        <button type="submit">Continue</button>
+      </form>
+    </main>
+
+    <footer class="author-info">
+      Coded by <a href="#">Abhishek Kumar</a> | Challenge by
+      <a
+        href="https://www.devchallenges.io?ref=challenge"
+        target="_blank"
+        rel="noopener noreferrer"
+        >devChallenges.io</a
+      >.
+    </footer>
+  </body>
+</html>
